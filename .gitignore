@@ -1,0 +1,27 @@
+# System / OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Everything outside the Elimu website
+Design Elements/
+Site_108740574/
+Site_2758218634/
+ELIMU SERVICE UNIT.docx
+src/
+public/
+node_modules/
+dist/
+build/
+*.log
+.env*
+package.json
+package-lock.json
+vite.config.js
+eslint.config.js
+Digitech_Agency_Complete_Website_Content_Blueprint.pdf
